@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Validar E2E Kafka",
+			"type": "shell",
+			"command": "JAVA_HOME=/Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home bash scripts/validar-e2e.sh",
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}

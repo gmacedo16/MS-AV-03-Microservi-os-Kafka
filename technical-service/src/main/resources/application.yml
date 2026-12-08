@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: technical-service
+  kafka:
+    consumer:
+      properties:
+        spring.json.value.default.type: br.edu.espm.msav03.technical.ChamadoEvento
+        spring.json.use.type.headers: false
+  config:
+    import: optional:configserver:http://localhost:8888
